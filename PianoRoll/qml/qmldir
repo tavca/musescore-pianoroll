@@ -1,0 +1,8 @@
+singleton Theme 1.0 Theme.qml
+Toolbar 1.0 Toolbar.qml
+Ruler 1.0 Ruler.qml
+Keyboard 1.0 Keyboard.qml
+NoteGrid 1.0 NoteGrid.qml
+NoteItem 1.0 NoteItem.qml
+VelocityLane 1.0 VelocityLane.qml
+ShortcutSettings 1.0 ShortcutSettings.qml
