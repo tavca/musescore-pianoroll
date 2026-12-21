@@ -1,5 +1,6 @@
 # MuseScore Piano Roll
 
+[![Latest release](https://img.shields.io/github/v/release/tavca/musescore-pianoroll?label=release)](https://github.com/tavca/musescore-pianoroll/releases/latest)
 ![MuseScore Studio 4.7+](https://img.shields.io/badge/MuseScore%20Studio-4.7%2B-blue)
 [![License: GPL v3](https://img.shields.io/badge/license-GPL--3.0-blue)](LICENSE)
 ![Created with Claude](https://img.shields.io/badge/Created%20with%20Claude-black?logo=claudecode)
@@ -57,8 +58,10 @@ The roll and the score stay in sync **both ways**:
 
 ## Installation
 
-1. Download this repository (or a release zip) and copy the **`PianoRoll`**
-   folder into your MuseScore plugins folder:
+1. Download `PianoRoll-<version>.zip` from the
+   [latest release](https://github.com/tavca/musescore-pianoroll/releases/latest),
+   unzip it and copy the **`PianoRoll`** folder into your MuseScore plugins
+   folder:
    - Windows: `%HOMEPATH%\Documents\MuseScore4\Plugins`
    - macOS: `~/Documents/MuseScore4/Plugins`
    - Linux: `~/Documents/MuseScore4/Plugins`

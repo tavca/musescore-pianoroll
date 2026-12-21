@@ -1,6 +1,6 @@
 # Changelog
 
-## Unreleased
+## 0.2.0 – 2026-12-21
 
 - Playback position line in the grid, ruler and velocity lane. It follows
   MuseScore's playback (tempo markings and repeats included), and the roll

@@ -24,7 +24,7 @@ MuseScore {
     id: root
     title: "Piano Roll"
     description: "DAW-style piano roll editor that stays in sync with the score."
-    version: "0.1.0"
+    version: "0.2.0"
     pluginType: "dialog"
     requiresScore: true
     categoryCode: "composing-arranging-tools"
